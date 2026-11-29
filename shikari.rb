@@ -5,20 +5,20 @@
 class Shikari < Formula
   desc "An opinionated Dev Cluster Provisioner using Lima"
   homepage "https://github.com/ranjandas/shikari"
-  version "0.8.0"
+  version "0.9.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/Ranjandas/shikari/releases/download/v0.8.0/shikari_Darwin_x86_64.tar.gz"
-      sha256 "c0c0e0ea8164d9a167e0d2314d3420991a7d4cf67d6be82a68a485963ee73a14"
+      url "https://github.com/Ranjandas/shikari/releases/download/v0.9.0/shikari_Darwin_x86_64.tar.gz"
+      sha256 "164e2e05a02c0e915c530b399fdd0da7e6ca3b26488d00174370c8c672eedca8"
 
       define_method(:install) do
         bin.install "shikari"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/Ranjandas/shikari/releases/download/v0.8.0/shikari_Darwin_arm64.tar.gz"
-      sha256 "be3a78eba127bb7fb968c827f13bccd2c7a83f5330d4e207107c9d00dc9aaf7f"
+      url "https://github.com/Ranjandas/shikari/releases/download/v0.9.0/shikari_Darwin_arm64.tar.gz"
+      sha256 "f45e08e36edb8efe56e9e0b68cf028eeee878a674d5841a148c1e3d4f6b05ed2"
 
       define_method(:install) do
         bin.install "shikari"
@@ -28,15 +28,15 @@ class Shikari < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Ranjandas/shikari/releases/download/v0.8.0/shikari_Linux_x86_64.tar.gz"
-      sha256 "dc5f94dab43656c65938c7af36c3bc99c82b8d33434f736d79d7e4d667a20fd8"
+      url "https://github.com/Ranjandas/shikari/releases/download/v0.9.0/shikari_Linux_x86_64.tar.gz"
+      sha256 "f1bac682f7c7995c3d57f68e4eea95b58017fb0850d5df068db8d19023e85eda"
       define_method(:install) do
         bin.install "shikari"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Ranjandas/shikari/releases/download/v0.8.0/shikari_Linux_arm64.tar.gz"
-      sha256 "300c8c1e6c57669d686b583322c61c0297e62d912ef03e3f119a5e45520a0bf3"
+      url "https://github.com/Ranjandas/shikari/releases/download/v0.9.0/shikari_Linux_arm64.tar.gz"
+      sha256 "08c299a3692a2dc79e62536c4c47543d8898c711e33853e05248db6439b04313"
       define_method(:install) do
         bin.install "shikari"
       end
